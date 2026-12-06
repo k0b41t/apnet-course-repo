@@ -31,7 +31,7 @@ This repo holds **how the course is taught**. The [AI Education guide](https://a
 | Unit | Title (College Board) | Days | Status |
 |---|---|---|---|
 | 1 | [Managing My Connections](units/01-my-connections/) | ~30 | Drafted for review |
-| 2 | Managing My Shared Connections | ~45 | Planned |
+| 2 | [Managing My Shared Connections](units/02-my-shared-connections/) | ~45 | Drafted for review |
 | 3 | Managing Many Connections | ~50 | Planned |
 | 4 | Managing Our Global Connections | ~40 | Planned |
 | — | Exam review and AP Exam (May) | ~10 | — |
