@@ -24,16 +24,16 @@ Where each College Board topic, learning objective (LO) and AI target is taught.
 | 2.5 Guarding My Network | 2.5.A, 2.5.B | [Lesson 2.5](../units/02-my-shared-connections/lesson-05-guarding-my-network.md) |
 | 2.6 Applying Defense: Securing My Network | 2.6.A, 2.6.B | [Lesson 2.6](../units/02-my-shared-connections/lesson-06-firewalls-and-segmentation.md) |
 
-### Unit 3 · Managing Many Connections *(planned)*
+### Unit 3 · Managing Many Connections
 
 | Topic | LOs | Lesson |
 |---|---|---|
-| 3.1 Planning a Network | 3.1.A, 3.1.B | Lesson 3.1 |
-| 3.2 Creating a Network: Switching and Topologies | 3.2.A–3.2.D | Lesson 3.2 |
-| 3.3 Making It Work | 3.3.A–3.3.D | Lesson 3.3; cabling lab |
-| 3.4 Building the Boundaries | 3.4.A–3.4.C | Lesson 3.4 |
-| 3.5 Controlling the Traffic: Firewalls and Filtering | 3.5.A–3.5.C | Lesson 3.5; mitigation lab |
-| 3.6 Restored Connections | 3.6.A–3.6.C | Lesson 3.6 |
+| 3.1 Planning a Network | 3.1.A, 3.1.B | [Lesson 3.1](../units/03-many-connections/lesson-01-planning-a-network.md) |
+| 3.2 Creating a Network: Switching and Topologies | 3.2.A–3.2.D | [Lesson 3.2](../units/03-many-connections/lesson-02-switching-and-topologies.md) |
+| 3.3 Making It Work | 3.3.A–3.3.D | [Lesson 3.3](../units/03-many-connections/lesson-03-configuring-and-verifying.md); [Lab 3A](../units/03-many-connections/labs/lab-03a-cable-and-build-a-lan.md) |
+| 3.4 Building the Boundaries | 3.4.A–3.4.C | [Lesson 3.4](../units/03-many-connections/lesson-04-segmentation-and-subnetting.md) |
+| 3.5 Controlling the Traffic: Firewalls and Filtering | 3.5.A–3.5.C | [Lesson 3.5](../units/03-many-connections/lesson-05-firewalls-and-filtering.md); [Lab 3B](../units/03-many-connections/labs/lab-03b-mitigations-with-and-without-ai.md) |
+| 3.6 Restored Connections | 3.6.A–3.6.C | [Lesson 3.6](../units/03-many-connections/lesson-06-document-diagnose-fix.md) |
 
 ### Unit 4 · Managing Our Global Connections *(planned)*
 
@@ -52,7 +52,7 @@ Where each College Board topic, learning objective (LO) and AI target is taught.
 |---|---|---|---|
 | [NET-1](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-1--troubleshoot-with-and-without-ai-cb) Troubleshoot with and without AI | Lesson 1.1 | Lessons 2.1, 3.6, 4.1, 4.2 | [Lab 1](../units/01-my-connections/labs/lab-01-troubleshoot-with-and-without-ai.md) |
 | [NET-2](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-2--prompt-for-and-evaluate-ai-network-designs-cb) Prompt for and evaluate AI network designs | Lesson 2.4 | Lesson 3.2 (LO 3.2.D) | [Lab 2](../units/02-my-shared-connections/labs/lab-02-prompt-critique-build.md) |
-| [NET-3](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-3--choose-security-controls-with-and-without-ai-cb) Choose security controls with and without AI | Lesson 1.3 | Lessons 2.5, 3.4, 4.5 | Unit 3 mitigation lab |
+| [NET-3](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-3--choose-security-controls-with-and-without-ai-cb) Choose security controls with and without AI | Lesson 1.3 | Lessons 2.5, 3.4, 4.5 | [Lab 3B](../units/03-many-connections/labs/lab-03b-mitigations-with-and-without-ai.md) |
 | [NET-4](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-4--collaborate-with-ai-and-protect-network-data-cb--ext) Collaborate with AI and protect network data | Lesson 1.0 (rules) | Lesson 2.2; every team project | [Scenario 2A project](../units/02-my-shared-connections/projects/scenario-2a-incident-report.md) |
 | [NET-5](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-5--how-machine-learning-watches-the-network-ext) How machine learning watches the network | Lesson 4.5 | — | Unit 4 IDS lab |
 | [NET-6](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-6--ai-on-the-network-and-ai-in-network-jobs-ext) AI on the network, and AI in network jobs | Lesson 3.1 | Lesson 4.6 | Unit 4 plan note and career brief |
