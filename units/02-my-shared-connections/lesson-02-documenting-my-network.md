@@ -25,7 +25,7 @@ Students will be able to:
 - Team SOHO kits; RouterOS virtual machines
 - Hex and binary conversion practice sheets
 - Diagram tool (any district-approved drawing tool) or paper
-- [Redaction checklist](../../../handouts/redaction-checklist.md)
+- [Redaction checklist](../../handouts/redaction-checklist.md)
 
 ## Safeguards
 
