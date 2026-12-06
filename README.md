@@ -33,7 +33,7 @@ This repo holds **how the course is taught**. The [AI Education guide](https://a
 | 1 | [Managing My Connections](units/01-my-connections/) | ~30 | Drafted for review |
 | 2 | [Managing My Shared Connections](units/02-my-shared-connections/) | ~45 | Drafted for review |
 | 3 | [Managing Many Connections](units/03-many-connections/) | ~50 | Drafted for review |
-| 4 | Managing Our Global Connections | ~40 | Planned |
+| 4 | [Managing Our Global Connections](units/04-global-connections/) | ~40 | Drafted for review |
 | — | Exam review and AP Exam (May) | ~10 | — |
 
 Calendar: [pacing](course-guide/pacing.md). Where every College Board topic and AI target is taught: [standards map](course-guide/standards-map.md). Students who skip this course: [skip check](course-guide/skip-check.md).

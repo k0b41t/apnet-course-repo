@@ -17,7 +17,7 @@ College Board resources are used as published, and the lessons in this repo are 
 | 1 | 1A · The Case of the Sluggish Device | Device recovery walkthrough | [Unit 1 project](../units/01-my-connections/projects/scenario-1a-device-recovery-walkthrough.md) |
 | 2 | 2A · Computer Lab Disconnected | Network troubleshooting incident report | [Unit 2 project](../units/02-my-shared-connections/projects/scenario-2a-incident-report.md) |
 | 3 | 3A · Game Day Network Design | Event network document | [Unit 3 project](../units/03-many-connections/projects/scenario-3a-game-day-network.md) |
-| 4 | 4A · Grocery Store Downtime | Incident evidence and impact report | Unit 4 project (planned) |
+| 4 | 4A · Grocery Store Downtime | Incident evidence and impact report | [Unit 4 project](../units/04-global-connections/projects/scenario-4a-grocery-store-downtime.md) |
 
 ## Professional and legal norms
 

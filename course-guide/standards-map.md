@@ -1,6 +1,6 @@
 # Standards Map
 
-Where each College Board topic, learning objective (LO) and AI target is taught. Codes come from the AP Networking Course Framework for the 2026–27 pilot. Units not yet written are marked *planned*.
+Where each College Board topic, learning objective (LO) and AI target is taught. Codes come from the AP Networking Course Framework for the 2026–27 pilot. Every topic links to the lesson that teaches it.
 
 ## College Board topics → lessons
 
@@ -35,16 +35,17 @@ Where each College Board topic, learning objective (LO) and AI target is taught.
 | 3.5 Controlling the Traffic: Firewalls and Filtering | 3.5.A–3.5.C | [Lesson 3.5](../units/03-many-connections/lesson-05-firewalls-and-filtering.md); [Lab 3B](../units/03-many-connections/labs/lab-03b-mitigations-with-and-without-ai.md) |
 | 3.6 Restored Connections | 3.6.A–3.6.C | [Lesson 3.6](../units/03-many-connections/lesson-06-document-diagnose-fix.md) |
 
-### Unit 4 · Managing Our Global Connections *(planned)*
+### Unit 4 · Managing Our Global Connections
 
 | Topic | LOs | Lesson |
 |---|---|---|
-| 4.1 What Happens When Networks Break or Fail? | 4.1.A, 4.1.B | Lesson 4.1 |
-| 4.2 The Language of the Network | 4.2.A–4.2.C | Lesson 4.2 |
-| 4.3 Tools of Network Analysts: Using the CLI | 4.3.A, 4.3.B | Lesson 4.3 |
-| 4.4 How Data Travel the Internet | 4.4.A–4.4.C | Lesson 4.4 |
-| 4.5 From the Inside Out: Monitoring and Defending a Large Network | 4.5.A–4.5.D | Lesson 4.5; IDS lab |
-| 4.6 Moving Forward: Designing for Reliability and Growth | 4.6.A, 4.6.B | Lesson 4.6 |
+| 4.1 What Happens When Networks Break or Fail? | 4.1.A, 4.1.B | [Lesson 4.1](../units/04-global-connections/lesson-01-when-networks-fail.md) |
+| 4.2 The Language of the Network | 4.2.A–4.2.C | [Lesson 4.2](../units/04-global-connections/lesson-02-protocols-and-models.md) |
+| 4.3 Tools of Network Analysts: Using the CLI | 4.3.A, 4.3.B | [Lesson 4.3](../units/04-global-connections/lesson-03-using-the-cli.md) |
+| 4.4 How Data Travel the Internet | 4.4.A–4.4.C | [Lesson 4.4](../units/04-global-connections/lesson-04-routing-and-paths.md) |
+| 4.5 From the Inside Out: Monitoring and Defending a Large Network | 4.5.A–4.5.D | [Lesson 4.5](../units/04-global-connections/lesson-05-monitoring-and-defending.md); [Lab 4](../units/04-global-connections/labs/lab-04-how-machine-learning-watches-the-network.md) |
+| 4.6 Moving Forward: Designing for Reliability and Growth | 4.6.A, 4.6.B | [Lesson 4.6](../units/04-global-connections/lesson-06-reliability-and-growth.md) |
+| Pathway extension: AI in network jobs | — | [Lesson 4.7](../units/04-global-connections/lesson-07-ai-in-network-jobs.md) |
 
 ## AI targets → lessons
 
@@ -54,8 +55,8 @@ Where each College Board topic, learning objective (LO) and AI target is taught.
 | [NET-2](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-2--prompt-for-and-evaluate-ai-network-designs-cb) Prompt for and evaluate AI network designs | Lesson 2.4 | Lesson 3.2 (LO 3.2.D) | [Lab 2](../units/02-my-shared-connections/labs/lab-02-prompt-critique-build.md) |
 | [NET-3](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-3--choose-security-controls-with-and-without-ai-cb) Choose security controls with and without AI | Lesson 1.3 | Lessons 2.5, 3.4, 4.5 | [Lab 3B](../units/03-many-connections/labs/lab-03b-mitigations-with-and-without-ai.md) |
 | [NET-4](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-4--collaborate-with-ai-and-protect-network-data-cb--ext) Collaborate with AI and protect network data | Lesson 1.0 (rules) | Lesson 2.2; every team project | [Scenario 2A project](../units/02-my-shared-connections/projects/scenario-2a-incident-report.md) |
-| [NET-5](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-5--how-machine-learning-watches-the-network-ext) How machine learning watches the network | Lesson 4.5 | — | Unit 4 IDS lab |
-| [NET-6](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-6--ai-on-the-network-and-ai-in-network-jobs-ext) AI on the network, and AI in network jobs | Lesson 3.1 | Lesson 4.6 | Unit 4 plan note and career brief |
+| [NET-5](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-5--how-machine-learning-watches-the-network-ext) How machine learning watches the network | Lesson 4.5 | — | [Lab 4](../units/04-global-connections/labs/lab-04-how-machine-learning-watches-the-network.md) |
+| [NET-6](https://ai-ed.omegabluecs.com/cte-ap-networking/#net-6--ai-on-the-network-and-ai-in-network-jobs-ext) AI on the network, and AI in network jobs | Lesson 3.1 | Lesson 4.6 | [Lesson 4.6](../units/04-global-connections/lesson-06-reliability-and-growth.md) plan note and [Lesson 4.7](../units/04-global-connections/lesson-07-ai-in-network-jobs.md) career brief |
 
 ## Course skills with AI
 
