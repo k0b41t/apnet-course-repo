@@ -9,6 +9,8 @@
 | **AI type** | Chat assistant (design suggestions, evaluated); notebook assistant (documentation from redacted inputs) |
 | **No-AI alternative** | Design and document without AI. Use the printed AI design to complete the evaluation section. |
 
+**Student version:** [Scenario 3A student scenario (PDF)](https://github.com/k0b41t/apnet-course-repo/blob/main/units/03-many-connections/projects/s3a-game-day-network-student.pdf), with fillable reflection boxes; the same scenario as a [web page](s3a-game-day-network-student.md). Give it to each team. It frames the task as a request from a made-up school's event director and includes the event details (user groups, devices, venue and uplink), and states the mission, the constraints, the checkpoints and the scoring, and leaves the process to the team. The rest of this page is the teacher version. To change the event details, edit them in the `-student.md` file. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Based on the College Board's **Scenario 3A · Game Day Network Design**. Your school is hosting a regional gaming tournament with a live audience and an online livestream. Players, coaches, staff, judges and spectators all need the network. Slow or dropped connections could disrupt the stream, delay matches, or even change the outcome. Plan a network that supports every device and user type.

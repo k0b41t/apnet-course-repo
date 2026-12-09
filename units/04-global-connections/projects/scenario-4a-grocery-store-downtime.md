@@ -9,6 +9,8 @@
 | **AI type** | Chat or notebook assistant (optional), with redacted, made-up evidence only |
 | **No-AI alternative** | Complete the report without AI |
 
+**Student version:** [Scenario 4A student scenario (PDF)](https://github.com/k0b41t/apnet-course-repo/blob/main/units/04-global-connections/projects/s4a-grocery-store-downtime-student.pdf), with fillable reflection boxes; the same scenario as a [web page](s4a-grocery-store-downtime-student.md). Give it to each team. It frames the task as a request from a made-up grocery store's manager and lists what is in the evidence packet; you still provide the packet itself, and states the mission, the constraints, the checkpoints and the scoring, and leaves the process to the team. The rest of this page is the teacher version. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Based on the College Board's **Scenario 4A · Grocery Store Downtime**. You're an IT support intern at a local grocery store. On a busy Saturday morning, prices are wrong, the inventory system shows items as out of stock, and payments are unreliable. The manager fears a security incident affecting confidentiality, integrity and availability all at once.

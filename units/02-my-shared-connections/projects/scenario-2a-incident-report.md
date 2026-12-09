@@ -9,6 +9,8 @@
 | **AI type** | Notebook or chat assistant, as a team collaboration tool |
 | **No-AI alternative** | The team writes the report without AI. NET-4 is then shown through the redaction exercise in Lesson 2.2 plus a redacted-summary task the teacher assigns. |
 
+**Student version:** [Scenario 2A student scenario (PDF)](https://github.com/k0b41t/apnet-course-repo/blob/main/units/02-my-shared-connections/projects/s2a-incident-report-student.pdf), with fillable reflection boxes; the same scenario as a [web page](s2a-incident-report-student.md). Give it to each team. It frames the task as a support request from a made-up school, and states the mission, the constraints, the checkpoints and the scoring, and leaves the process to the team. The rest of this page is the teacher version. The user reports list general symptoms; edit them in the `-student.md` file to match the faults you plant. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Based on the College Board's **Scenario 2A · Computer Lab Disconnected**. You're the school technology support team. During a computer science class, things go wrong: a screen goes black, and several computers lose connectivity. Investigate, restore functionality as quickly as possible, and deliver an **incident report** on the root causes and the steps you took.
