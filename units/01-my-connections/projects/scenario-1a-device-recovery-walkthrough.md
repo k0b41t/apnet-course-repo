@@ -9,6 +9,8 @@
 | **AI type** | Chat assistant (optional, logged and verified) |
 | **No-AI alternative** | Complete the walkthrough without AI |
 
+**Student version:** [Scenario 1A student scenario (PDF)](https://github.com/k0b41t/apnet-course-repo/blob/main/units/01-my-connections/projects/s1a-device-recovery-walkthrough-student.pdf), with fillable reflection boxes; the same scenario as a [web page](s1a-device-recovery-walkthrough-student.md). Give it to each team. It frames the task as a help desk ticket from a made-up tutoring center and states the mission, the evidence, the constraints, the checkpoints and the scoring, and leaves the process to the team. The rest of this page is the teacher version. The ticket lists only general symptoms, so it fits whichever hidden problems you set on each device. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Based on the College Board's **Scenario 1A · The Case of the Sluggish Device**. A device is slow, apps lag and videos buffer, and it needs to work again quickly. Find the root cause with a structured process, fix it, and make a **device recovery walkthrough** that teaches someone else to follow your process.
